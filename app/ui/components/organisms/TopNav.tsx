@@ -1,10 +1,8 @@
 'use client';
 
-import { logout } from '@/app/(auth)/login/action';
 import NavLinks from '@/app/ui/components/molecules/NavLinks';
 import {
   LogoLight,
-  LogoutIcon,
   NotificationLight,
   SettingsLight,
 } from '@/public/assets';
@@ -109,14 +107,6 @@ export default function TopNav() {
             >
               Invoices
             </Link>
-            <div
-              onClick={() => logout()}
-              className="flex items-center w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg mt-24 gap-2"
-              role="menuitem"
-            >
-              <Image src={LogoutIcon} alt="TGS Hero" className="w-4 h-4" />
-              <span className="">Logout</span>
-            </div>
           </div>
         </div>
       )}

@@ -1,7 +1,5 @@
 'use client';
-import { logout } from '@/app/(auth)/login/action';
 import { IUser } from '@/app/_redux/slices/userDataSlice';
-import { LogoutIcon } from '@/public/assets';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -118,14 +116,6 @@ export default function TopHeader({ user }: { user: IUser }) {
             >
               Subscriptions
             </Link>
-            <div
-              onClick={() => logout()}
-              className="flex items-center w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 rounded-lg mt-24 gap-2"
-              role="menuitem"
-            >
-              <Image src={LogoutIcon} alt="TGS Hero" className="w-4 h-4" />
-              <span className="">Logout</span>
-            </div>
           </div>
         </div>
       )}
